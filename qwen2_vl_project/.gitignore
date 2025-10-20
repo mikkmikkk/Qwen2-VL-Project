@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+.env/
+
+# Model weights & cache
+offload/
+__pycache__/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Images and outputs
+*.jpg
+*.png
+out/
+results/
+
+# Python bytecode
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
